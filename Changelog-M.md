@@ -5,7 +5,7 @@ V 200-8-M
 * Wake gestures add camera gesture + general performance improves
 * Improve readahead performance
 * DTB: GPU round-up frequency numbers, starting in 100Mhz.
-* Add the lates imrpves to the wifi driver by CM dev.
+* Add the lates improves to the wifi driver by CM dev.
 * Enable Intellithermal
 * + General Improves
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page87#post67891171)
