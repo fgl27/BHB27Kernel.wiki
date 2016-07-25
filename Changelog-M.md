@@ -1,10 +1,22 @@
 ===================
+V 200-8-M
+====================
+* Jul-24-2016
+* Wake gestures add camera gesture + general performance improves
+* Improve readahead performance
+* DTB: GPU round-up frequency numbers, starting in 100Mhz.
+* Add the lates imrpves to the wifi driver by CM dev.
+* Enable Intellithermal
+* + General Improves
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page87#post67891171)
+
+===================
 V 200-7-M
 ====================
 * Jul-20-2016
 * fs: Async I/O latency to increase performance
 * Remove busybox, adapt start scripts to run on .sh
-* [XDA-Post]()
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/post67835204)
 
 ===================
 V 200-6-M
