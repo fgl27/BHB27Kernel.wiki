@@ -1,4 +1,15 @@
 ===================
+V 200-9-M
+====================
+* Ago-01-2016
+* sched: add sysfs interface for sched_balance_policy selection (powersaving or performance)
+* sched and cpufreq fixs from CAF
+* Set sync_threshold as per stock 1728Mhz
+* + General Improves
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page87#post67891171)
+
+
+===================
 V 200-8-M
 ====================
 * Jul-24-2016
