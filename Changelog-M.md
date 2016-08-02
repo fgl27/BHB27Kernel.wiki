@@ -6,8 +6,7 @@ V 200-9-M
 * sched and cpufreq fixs from CAF
 * Set sync_threshold as per stock 1728Mhz
 * + General Improves
-* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page87#post67891171)
-
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page90#post68004027)
 
 ===================
 V 200-8-M
