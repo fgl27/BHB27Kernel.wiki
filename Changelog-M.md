@@ -1,4 +1,18 @@
 ===================
+V 201-0-M
+====================
+* Ago-08-2016
+* Major updates all Over the kernel, over 400 changes too much to list it all.
+
+Most notable changes...
+* ext4: insert 3.18 version of fs/ext4, fs/jbd2 and associated
+* fs: f2fs: Backport from 4.5 kernel
+* fs: overlayfs: Backport from 3.18 kernel
+* Included adaptive lmk tune lmk values
+* Fix Impulse CPU GOV
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page90#post68004027)
+
+===================
 V 200-9-M
 ====================
 * Ago-01-2016
