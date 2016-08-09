@@ -10,7 +10,7 @@ Most notable changes...
 * fs: overlayfs: Backport from 3.18 kernel
 * Included adaptive lmk tune lmk values
 * Fix Impulse CPU GOV
-* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page90#post68004027)
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page91#post68103300)
 
 ===================
 V 200-9-M
