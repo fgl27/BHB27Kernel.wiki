@@ -1,9 +1,10 @@
 ===================
-V 201-0-M
+V 201-1-M
 ====================
 * Ago-11-2016
 * Add Process Reclaim support
 * Included a patch with the latest Google update general improves, bugs fix and security patch's
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page92#post68141722)
 
 ===================
 V 201-0-M
