@@ -2,7 +2,7 @@
 V 201-2-M
 ====================
 * Ago-14-2016
-* Remove some parts of Live Display to fix random reset of Kcal
+* Remove some parts of Live Display support to fix random reset of Kcal
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page94#post68178713)
 
 ===================
