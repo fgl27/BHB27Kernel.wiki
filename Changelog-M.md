@@ -2,7 +2,7 @@
 V 201-3-M
 ====================
 * Ago-20-2016
-* Disable PROCESS_RECLAIM the featuring doesn't work on custom ROM but over works on Stock.
+* Disable PROCESS_RECLAIM the featuring doesn't work on custom ROM but over works on Stock ROM.
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page96#post68284912)
 
 ===================
