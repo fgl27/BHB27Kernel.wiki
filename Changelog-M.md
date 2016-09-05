@@ -1,6 +1,7 @@
 ===================
 V 201-4-M
 ====================
+* Set-05-2016
 * Linux update 3.10.103
 * Fix Wake Gesture, it individual option can now works without S2W be enable. Thanks for flar2 for point the difference between N6 and Maxx
 * Add a device specific mode to dm-verity for handling corrupted blocks
