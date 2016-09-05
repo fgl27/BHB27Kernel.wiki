@@ -1,4 +1,15 @@
 ===================
+V 201-4-M
+====================
+* Linux update 3.10.103
+* Fix Wake Gesture, it individual option can now works without S2W be enable. Thanks for flar2 for point the difference between N6 and Maxx
+* Add a device specific mode to dm-verity for handling corrupted blocks
+* Replace virtual sdcard support ESD_FS with SDCARD_FS
+* Add better support for early random numbers
+* Improve memory allocation
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page99#post68546465)
+
+===================
 V 201-3-M
 ====================
 * Ago-20-2016
