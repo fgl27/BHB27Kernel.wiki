@@ -1,6 +1,16 @@
 ===================
 05-02-2016
 ====================
+* V.1.3.0-0-L
+* Linux update 3.10.103
+* Included the latest updates to Wake_gesture.
+* Fix Wake Gesture, it individual option can now works without S2W be enable. Thanks for flar2 for point the difference between N6 and Maxx
+* General improves
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page99#post68546537)
+
+===================
+05-02-2016
+====================
 * V.1.2.9-1-L
 * Made the necessary adjustments to build the kernel without a source (much easier on my end as my build machine is very limited)
 * Unified version for CM-Bse Custom ROM, base on AnyKernel2 scripts adapt it to work on Quark on LL.
