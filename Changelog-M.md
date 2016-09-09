@@ -1,4 +1,13 @@
 ===================
+V 201-5-M
+====================
+* Set-08-2016
+* Remove change - Improve memory allocation - from V 201-4-M, it cause some problems to video recording maybe others.
+* Add a Build.prop editor to the .zip some changes very minor may need a extra build.prop flag
+* Add "clean_devices" script - It clean off VZW config out of none VZW devices (A lot was add and is not need to XT1225 user or none Verizon users)
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page101#post68597386)
+
+===================
 V 201-4-M
 ====================
 * Set-05-2016
