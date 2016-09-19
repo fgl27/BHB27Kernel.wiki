@@ -1,6 +1,15 @@
 ===================
 V 201-6-M
 ====================
+* Set-18-2016
+* General CPU improves
+* Add state notifier driver
+* General security/kernel updates
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page104#post68754335)
+
+===================
+V 201-6-M
+====================
 * Set-12-2016
 * Run "clean_devices" script before apps start to prevent harmless FC of just removed app.
 * Fix adb su of cm su
