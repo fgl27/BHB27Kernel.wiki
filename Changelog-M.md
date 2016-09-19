@@ -2,6 +2,8 @@
 V 201-7-M
 ====================
 * Set-18-2016
+* Add Blu_plug Hotplug
+* Update Impulse and Interactive to the latest Version
 * General CPU improves
 * Add state notifier driver
 * General security/kernel updates
