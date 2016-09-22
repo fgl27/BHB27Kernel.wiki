@@ -1,4 +1,14 @@
 ===================
+V 201-8-M
+====================
+* Set-22-2016
+* Minor version Up
+* Init improve code to much latest changes to custom ROM
+* Minor improve of F2FS and impulse CPU GOV
+* Disable ZEN hotplug it doesn't not work.
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page107#post68813446)
+
+===================
 V 201-7-M
 ====================
 * Set-18-2016
