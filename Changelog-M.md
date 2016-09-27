@@ -1,4 +1,12 @@
 ===================
+V 201-9-M
+====================
+* Set-27-2016
+* Updates Hotplugs to the latest version
+* Init improve code
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/post68888643)
+
+===================
 V 201-8-M
 ====================
 * Set-22-2016
