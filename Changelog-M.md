@@ -1,4 +1,18 @@
 ===================
+V 202-0-M
+====================
+* Oct-02-2016
+* Set default scheduler policy is to powersaving
+* add maple IO
+* Update Intellithermal
+* Add some new CPU Gov Kraken, chill, Dynamic interactive, ondemand eps, smartmaxx eps, mythx plug, Hellsactive
+* Fix some default freq value of some CPU Gov
+* Fix safetynet verification of course without ROOT 
+* Change the SuperSu support on Stock read the TWRP screen or XDA post
+* General improves and updates
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/post68957457)
+
+===================
 V 201-9-M
 ====================
 * Set-27-2016
