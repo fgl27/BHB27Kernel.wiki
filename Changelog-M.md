@@ -3,7 +3,7 @@ V 202-0-M
 ====================
 * Oct-02-2016
 * Set default scheduler policy to powersaving
-* add maple IO add as default IO
+* add maple IO, set it as default IO
 * Update Intellithermal
 * Add some new CPU Gov Kraken, chill, Dynamic interactive, ondemand eps, smartmaxx eps, mythx plug, Hellsactive
 * Fix some default freq value of some CPU Gov
