@@ -2,6 +2,14 @@
 V 202-0-M
 ====================
 * Oct-02-2016
+* [Official iSu integration and released](https://www.androidfilehost.com/?w=files&flid=120360)
+* General init improve
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page114#post69008124)
+
+===================
+V 202-0-M
+====================
+* Oct-02-2016
 * Set default scheduler policy to powersaving
 * add maple IO, set it as default IO
 * Update Intellithermal
