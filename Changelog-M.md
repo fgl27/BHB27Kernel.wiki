@@ -2,7 +2,7 @@
 V 202-2-M
 ====================
 * Oct-12-2016
-* [Add iSu Reboot service support](https://www.androidfilehost.com/?w=files&flid=120360) No need to install the .zip in iSu Download folder
+* [Add iSu Reboot service support to iSu V1.2](https://www.androidfilehost.com/?w=files&flid=120360) No need to install the .zip in iSu Download folder
 * Revert some Thermal changes to restore thermal to previously stable status
 * General Kernel improves
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page116#post69097335)
