@@ -1,4 +1,14 @@
 ===================
+V 202-3-M
+====================
+* Oct-20-2016
+* Add iSu Kernel support to iSu V1.3 [Download iSu](https://www.androidfilehost.com/?w=files&flid=120360) No need to install the .zip in iSu Download folder [iSu Changelog](https://github.com/bhb27/isu/wiki/Changelog/)
+* Enable Audio compress offload features (Reduce CPU load in audio playback)
+* Add latest Kernel Security patch
+* General Linux updates and improves
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page120#post69211913)
+
+===================
 V 202-2-M
 ====================
 * Oct-12-2016
