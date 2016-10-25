@@ -1,4 +1,13 @@
 ===================
+V 202-4-M
+====================
+* Oct-25-2016
+* Linux update 3.10.104
+* Add latest Kernel Security patch
+* General Linux updates and improves
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page122#post69303109)
+
+===================
 V 202-3-M
 ====================
 * Oct-20-2016
