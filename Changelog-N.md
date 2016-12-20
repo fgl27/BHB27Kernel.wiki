@@ -1,4 +1,13 @@
 ===================
+V 32-N
+====================
+* Dec-20-2016
+* Latest Google security and bugs fix for nougat
+* A lot of kernel improves
+* Fix Tethering support
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page131#post70180688)
+
+===================
 V 31-N
 ====================
 * Dec-15-2016
