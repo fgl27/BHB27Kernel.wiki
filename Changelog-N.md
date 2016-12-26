@@ -1,10 +1,20 @@
 ===================
+V 33-N
+====================
+* Dec-26-2016
+* Add a cmdline patch for safety net pass, this makes safety net believed that the android running is "Official" and the bootloder is locked, this is only on the android side, bootloader will display modify and unloked, but the point here is to pass safety net.
+* Security and bugs fix for nougat
+* General Kernel improves
+* New Hotplug AutoSMP
+* Add ondemand base CPUGOV and update interactive
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page131#post70180688)
+
+===================
 V 32-N
 ====================
 * Dec-20-2016
 * Latest Google security and bugs fix for nougat
 * A lot of kernel improves
-* Fix Tethering support
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page131#post70180688)
 
 ===================
