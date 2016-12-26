@@ -7,7 +7,7 @@ V 33-N
 * General Kernel improves
 * New Hotplug AutoSMP
 * Add ondemand base CPUGOV and update interactive
-* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page131#post70180688)
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page131#post70264644)
 
 ===================
 V 32-N
