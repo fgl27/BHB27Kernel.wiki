@@ -10,8 +10,10 @@ Welcome to the BHB27Kernel wiki!
 
 * [Lollipop](https://www.androidfilehost.com/?w=files&flid=50121)
 * [Marshmallow](https://www.androidfilehost.com/?w=files&flid=50122)
+* [Nougat](https://www.androidfilehost.com/?w=files&flid=135512)
 
 # Changelog:
 
 *  [Lollipop](https://github.com/bhb27/BHB27Kernel/wiki/Changelog-L)
 *  [Marshmallow](https://github.com/bhb27/BHB27Kernel/wiki/Changelog-M)
+*  [Nougat](https://github.com/bhb27/BHB27Kernel/wiki/Changelog-N)
