@@ -1,4 +1,15 @@
 ===================
+V 34-N
+====================
+* Jan-09-2017
+* Add multi thread zram + zram update from upstream
+* Security and bugs fix for nougat
+* General Kernel improves
+* Add Lionfish CPUGOV
+* Improve cmdline patch make it invisible so google Moto or wherever will have to invented something else to block custom ROM from using safety net
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page133#post70474285)
+
+===================
 V 33-N
 ====================
 * Dec-26-2016
