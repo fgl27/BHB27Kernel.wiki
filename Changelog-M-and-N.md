@@ -1,4 +1,15 @@
 ===================
+V 35
+====================
+* Jan-14-2017
+* Unified version for all ROM Nougat and Marshmallow Custom or Stock
+* Disable multi thread zram + zram update from upstream from last version
+* Security and bugs fix
+* Kernel Performance improves
+* General improves to Stock Marshamallow
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page133#post70474285)
+
+===================
 V 34-N
 ====================
 * Jan-09-2017
