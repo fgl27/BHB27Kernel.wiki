@@ -2,7 +2,7 @@
 V 35
 ====================
 * Jan-14-2017
-* Unified version for all ROM Nougat and Marshmallow, Custom or Stock
+* Unified version for all ROM's Nougat or Marshmallow, Custom or Stock
 * Disable multi thread zram + zram update from upstream from last version
 * Security and bugs fix
 * Kernel Performance improves
