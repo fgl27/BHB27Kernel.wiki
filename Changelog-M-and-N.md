@@ -1,4 +1,13 @@
 ===================
+V 36
+====================
+* Jan-17-2017
+* Improve multi ROM support
+* Enable more audio sample rates and High quality audio
+* General performance improves
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page135#post70601135)
+
+===================
 V 35
 ====================
 * Jan-14-2017
@@ -7,7 +16,7 @@ V 35
 * Security and bugs fix
 * Kernel Performance improves
 * Exposed all  wake locks so they can be controlled by the app
-* General improves to Stock Marshamallow
+* General improves to Stock Marshmallow
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page133#post70555067)
 
 ===================
