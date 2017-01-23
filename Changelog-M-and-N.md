@@ -1,4 +1,11 @@
 ===================
+V 37
+====================
+* Jan-23-2017
+* General performance improves, security updates and bugs fix.
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page136#post70687895)
+
+===================
 V 36
 ====================
 * Jan-17-2017
