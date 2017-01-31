@@ -1,4 +1,12 @@
 ===================
+V 38
+====================
+* Jan-31-2017
+* Update to latest Motorola sources for XT1225 and XT1254 improve all devices compatibility
+* General performance improves, security updates and bugs fix.
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page137#post70814789)
+
+===================
 V 37
 ====================
 * Jan-23-2017
