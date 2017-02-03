@@ -1,4 +1,12 @@
 ===================
+V 39
+====================
+* Feb-03-2017
+* Fix Moto app camera gestures on Stock XT1225
+* General performance improves
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page138#post70868212)
+
+===================
 V 38
 ====================
 * Jan-31-2017
