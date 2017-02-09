@@ -1,4 +1,12 @@
 ===================
+V 40
+====================
+* Feb-09-2017
+* Latest google security update
+* General performance improves
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page140#post70951296)
+
+===================
 V 39
 ====================
 * Feb-03-2017
