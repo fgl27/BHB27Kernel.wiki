@@ -1,4 +1,12 @@
 ===================
+V 41
+====================
+* Feb-13-2017
+* Linux update 3.10.105
+* General performance improves and bugs fix
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page140#post71017902)
+
+===================
 V 40
 ====================
 * Feb-09-2017
