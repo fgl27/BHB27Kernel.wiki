@@ -1,4 +1,12 @@
 ===================
+V 42
+====================
+* Feb-16-2017
+* Fix wrong stock values for some CPU-GOV tunables
+* Minor general improves
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page140#post71017902)
+
+===================
 V 41
 ====================
 * Feb-13-2017
