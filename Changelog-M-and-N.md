@@ -5,6 +5,7 @@ V 43
 * Improves to MPDecision in Stock
 * Add one wifi change that improves ping, change one line one value ini WCNSS_qcom_cfg init, if the users fell that need to use the file that has be passed on XDA fell free, just don't report bugs about it
 * General improves to kernel and kernel modules
+* Add a new TCP CONG SOCIOPATH 
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page143#post71255741)
 
 ===================
