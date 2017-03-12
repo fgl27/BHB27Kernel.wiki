@@ -1,4 +1,12 @@
 ===================
+V 44
+====================
+* Mar-12-2017
+* Latest security update
+* A bunch of bug fixes and improves
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page144#post71396493)
+
+===================
 V 43
 ====================
 * Mar-02-2017
