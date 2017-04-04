@@ -1,4 +1,11 @@
-===================
+V 45
+====================
+* Appril-04-2017
+* Latest security update
+* A bug fixes and improves
+* A latest bug fixes and improves to WiFi driver
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page147#post71728188)
+
 V 44
 ====================
 * Mar-12-2017
@@ -6,7 +13,6 @@ V 44
 * A bunch of bug fixes and improves
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page144#post71396493)
 
-===================
 V 43
 ====================
 * Mar-02-2017
@@ -16,7 +22,6 @@ V 43
 * Add a new TCP CONG SOCIOPATH 
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page143#post71255741)
 
-===================
 V 42
 ====================
 * Feb-16-2017
@@ -24,7 +29,6 @@ V 42
 * Minor general improves
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page142#post71056426)
 
-===================
 V 41
 ====================
 * Feb-13-2017
@@ -32,7 +36,6 @@ V 41
 * General performance improves and bugs fix
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page140#post71017902)
 
-===================
 V 40
 ====================
 * Feb-09-2017
@@ -40,7 +43,6 @@ V 40
 * General performance improves
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page140#post70951296)
 
-===================
 V 39
 ====================
 * Feb-03-2017
@@ -48,7 +50,6 @@ V 39
 * General performance improves
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page138#post70868212)
 
-===================
 V 38
 ====================
 * Jan-31-2017
@@ -56,14 +57,12 @@ V 38
 * General performance improves, security updates and bugs fix.
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page137#post70814789)
 
-===================
 V 37
 ====================
 * Jan-23-2017
 * General performance improves, security updates and bugs fix.
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page136#post70687895)
 
-===================
 V 36
 ====================
 * Jan-17-2017
@@ -72,7 +71,6 @@ V 36
 * General performance improves
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page135#post70601135)
 
-===================
 V 35
 ====================
 * Jan-14-2017
@@ -84,7 +82,6 @@ V 35
 * General improves to Stock Marshmallow
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page133#post70555067)
 
-===================
 V 34-N
 ====================
 * Jan-09-2017
@@ -95,7 +92,6 @@ V 34-N
 * Improve cmdline patch make it invisible so google Moto or wherever will have to invented something else to block custom ROM from using safety net
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page133#post70474285)
 
-===================
 V 33-N
 ====================
 * Dec-26-2016
@@ -106,7 +102,6 @@ V 33-N
 * Add ondemand base CPUGOV and update interactive
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page131#post70264644)
 
-===================
 V 32-N
 ====================
 * Dec-20-2016
@@ -114,7 +109,6 @@ V 32-N
 * A lot of kernel improves
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page131#post70180688)
 
-===================
 V 31-N
 ====================
 * Dec-15-2016
@@ -122,7 +116,6 @@ V 31-N
 * Fix Tethering support
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page130#post70110303)
 
-===================
 V 30-N
 ====================
 * Dec-11-2016
