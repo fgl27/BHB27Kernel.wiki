@@ -1,3 +1,10 @@
+V 46
+====================
+* Appril-16-2017
+* Add extra wake lock options
+* Latest security update
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page149#post71904880)
+
 V 45
 ====================
 * Appril-04-2017
