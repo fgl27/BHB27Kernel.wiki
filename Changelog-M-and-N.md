@@ -1,3 +1,10 @@
+V 47
+====================
+* April-20-2017
+* Improve wake lock options
+* Update wifi driver, fix tethering.
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page150#post71947233)
+
 V 46
 ====================
 * April-16-2017
