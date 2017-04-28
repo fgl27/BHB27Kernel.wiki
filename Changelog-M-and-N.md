@@ -1,3 +1,10 @@
+V 48
+====================
+* April-20-2017
+* Disable state notifier driver and maple I/O to fix some conflicts
+* Update wifi driver init
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page151#post72077182)
+
 V 47
 ====================
 * April-20-2017
