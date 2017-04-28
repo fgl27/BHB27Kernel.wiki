@@ -1,6 +1,6 @@
 V 48
 ====================
-* April-20-2017
+* April-28-2017
 * Disable state notifier driver and maple I/O to fix some conflicts
 * Update wifi driver init
 * General improves
