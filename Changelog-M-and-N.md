@@ -1,3 +1,10 @@
+V 49
+====================
+* May-18-2017
+* Improve kernel for performance
+* Latest kernel security and bugs fixes
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page153#post72345643)
+
 V 48
 ====================
 * April-28-2017
