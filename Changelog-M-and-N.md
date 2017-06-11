@@ -1,3 +1,11 @@
+V 50
+====================
+* Jun-11-2017
+* A lot of improves to the kernel performance
+* Latest kernel security and bugs fixes
+* Enable dt2w and s2w on charge only mode aka charging with device off (custom ROM only for now)
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page153#post72632093)
+
 V 49
 ====================
 * May-18-2017
