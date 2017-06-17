@@ -1,6 +1,6 @@
 Welcome to the BHB27Kernel wiki!
 
-![logo](https://dl.dropboxusercontent.com/u/281742759/kernel/bk.png)
+![logo](https://raw.githubusercontent.com/bhb27/scripts/master/etc/images/bk.png)
   
 # [Kernel Source Code](https://github.com/bhb27/BHB27Kernel) 
 
