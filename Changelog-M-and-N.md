@@ -1,3 +1,10 @@
+V 53
+====================
+* July-01-2017
+* General improves to the kernel performance and bugs fixes
+* Latest Linux version
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page157#post72871553)
+
 V 52
 ====================
 * Jun-26-2017
