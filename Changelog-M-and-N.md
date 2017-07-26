@@ -1,3 +1,12 @@
+V 56
+====================
+* July-26-2017
+* General improves and bugs fixed
+* Add alucard hotplug
+* Enable a lot of I/O Scheduler
+* Expect this version to be 100% stable to all devices/ROMs.
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page159#post73179640)
+
 V 55
 ====================
 * July-15-2017
