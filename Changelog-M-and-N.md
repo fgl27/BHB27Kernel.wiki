@@ -1,3 +1,11 @@
+V 57
+====================
+* August-08-2017
+* Re-update Linux to latest version, after last change to make the kernel stable linux wasn't update to latest
+* Latest Security path
+* General change to improve performance and battery
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page159#post73329961)
+
 V 56
 ====================
 * July-26-2017
