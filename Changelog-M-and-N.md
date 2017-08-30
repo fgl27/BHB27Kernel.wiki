@@ -1,3 +1,9 @@
+V 62
+====================
+* August-30-2017
+* General improves and bugs fixes
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page161#post73600494)
+
 V 61
 ====================
 * August-23-2017
