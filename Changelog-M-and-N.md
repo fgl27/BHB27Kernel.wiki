@@ -2,7 +2,7 @@ V 63
 ====================
 * August-31-2017
 * Fix safety net fails on custom ROM
-* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page161#post73600494)
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/post73612549#post73612549)
 
 V 62
 ====================
