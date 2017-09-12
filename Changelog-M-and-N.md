@@ -1,3 +1,9 @@
+V 65
+====================
+* September-12-2017
+* Fix regression of V6.4 that causes wrong idle time e calculated as active time for the radio.
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page164#post73766096)
+
 V 64
 ====================
 * September-11-2017
