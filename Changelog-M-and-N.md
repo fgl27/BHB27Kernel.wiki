@@ -1,3 +1,12 @@
+V 66
+====================
+* September-16-2017
+* LMK, CPU and GPU improves
+* Better performance after wake from deep sleep
+* Prepare kernel for app Ram control
+* General improves, security patches and bugs fixes
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page166#post73818642)
+
 V 65
 ====================
 * September-12-2017
