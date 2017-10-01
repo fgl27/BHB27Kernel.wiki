@@ -1,3 +1,9 @@
+V 68
+====================
+* October-01-2017
+* Fix stereo recording from kernel side
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page166#post73992241)
+
 V 67
 ====================
 * September-26-2017
