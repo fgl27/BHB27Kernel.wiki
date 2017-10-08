@@ -1,5 +1,12 @@
 V 69
 ====================
+* October-08-2017
+* General improves, security patches and bugs fixes
+* As I remove old Notification Led support if yours ROM did not update and it stop check xda post for a proper update
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page167#post74082563)
+
+V 69
+====================
 * October-04-2017
 * General improves, security patches and bugs fixes
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page167#post74036023)
