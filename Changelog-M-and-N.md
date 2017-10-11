@@ -1,5 +1,15 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL.md)
 ====================
+
+V 71
+====================
+* October-11-2017
+* Update and enable ZRAM and KSM drivers by default, check XDA post on how to disable ZRAM or change it's disk size
+* Tune LMK
+* General improves, security patches and bugs fixes
+* For complete changelog list check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page167#post74121220)
+
 V 70
 ====================
 * October-08-2017
