@@ -1,6 +1,15 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL.md)
 ====================
 
+V 72
+====================
+* October-14-2017
+* Update ION Memory Manager driver
+* Enable adaptive LMK + improves to LMK and vmpressure
+* General improves, security patches and bugs fixes
+* For complete changelog list check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page168#post74156750)
+
 V 71
 ====================
 * October-11-2017
