@@ -4,7 +4,7 @@
 V 73
 ====================
 * October-18-2017
-* Kernel side security fixes for [**WPA2 WiFi Protocol Vulnerability KRACK**](https://www.xda-developers.com/wpa2-wifi-protocol-vulnerability-krack/), for complete protection is needed A updated N ROM from October 17 2017 or up.
+* Kernel side security fixes for [**WPA2 WiFi Protocol Vulnerability KRACK**](https://www.xda-developers.com/wpa2-wifi-protocol-vulnerability-krack/), for complete protection is needed a updated N ROM from October 17 2017 or up.
 * For complete changelog list check the **BHB27KERNEL source Changelog** link on the top of the page
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page168#post74206735)
 
