@@ -1,6 +1,15 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL.md)
 ====================
 
+V 75
+====================
+* October-24-2017
+* Add new CPU gov INTELLIMM
+* Hotplug autosmp & blu_plug update resume process
+* General improves and bug fixes
+* For complete changelog list check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page169#post74277870)
+
 V 74
 ====================
 * October-22-2017
