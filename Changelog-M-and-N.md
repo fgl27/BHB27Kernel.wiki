@@ -1,6 +1,16 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL.md)
 ====================
 
+V 76
+====================
+* October-29-2017
+* Add a separated notification led brightness path this prevents conflixt that can make the led stay always on during a notification.
+* Notification Led library components to prevent incompatibility with Nougat ROM's that don't have this kenrel implementation
+* Reset max frequency when BCL is deactivated
+* General improves and bug fixes
+* For complete changelog list check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page170#post74336996)
+
 V 75
 ====================
 * October-24-2017
