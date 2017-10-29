@@ -4,7 +4,7 @@
 V 76
 ====================
 * October-29-2017
-* Add a separated notification led brightness path this prevents conflixt that can make the led stay always on during a notification.
+* Add a separated notification led brightness path this prevents conflict that can make the led stay always on during a notification.
 * Add Notification Led library components to kernel zip, to prevent incompatibility with Nougat ROM's that don't have this kernel implementation
 * Reset max frequency when BCL is deactivated
 * General improves and bug fixes
