@@ -1,6 +1,13 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL.md)
 ====================
 
+V 77.1
+====================
+* October-31-2017
+* Wakealock print active/deactivate source (to see what is causing wake and improve the Wakealock tools)
+* For complete changelog list check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page171#post74361388)
+
 V 77
 ====================
 * October-31-2017
