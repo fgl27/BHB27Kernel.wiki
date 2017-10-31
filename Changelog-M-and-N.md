@@ -1,6 +1,15 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL.md)
 ====================
 
+V 77
+====================
+* October-31-2017
+* Fix read/write problem of some app to sdcard on stock ROM
+* Fix msm_hsic, timerfd and netlink wakelockers disabler (the kernel wasn't respecting the disable state)
+* General improves and bug fixes
+* For complete changelog list check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page171#post74358769)
+
 V 76
 ====================
 * October-29-2017
