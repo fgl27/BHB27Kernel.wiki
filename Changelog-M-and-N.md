@@ -1,6 +1,15 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL.md)
 ====================
 
+V 78
+====================
+* November-04-2017
+* Set default LMK valuer higher to prevent random slowdowns
+* General improves and bug fixes
+* For complete changelog list check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page172#post74405127)
+
+
 V 77.1
 ====================
 * October-31-2017
