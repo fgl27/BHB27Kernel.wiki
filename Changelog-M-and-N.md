@@ -1,6 +1,18 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL.md)
 ====================
 
+V 79
+====================
+* November-11-2017
+* Linux update 3.10.108
+* Latest kernel security patches
+* New CPU govs Blu and Despair
+* New featuring Dinamic Fsync
+* Update KSM to latest UKSM version
+* General improves and bug fixes
+* For complete changelog list check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page175#post74479255)
+
 V 78
 ====================
 * November-04-2017
@@ -8,7 +20,6 @@ V 78
 * General improves and bug fixes
 * For complete changelog list check the **BHB27KERNEL source Changelog** link on the top of the page
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page172#post74405127)
-
 
 V 77.1
 ====================
