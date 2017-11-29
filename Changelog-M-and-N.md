@@ -1,6 +1,14 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL.md)
 ====================
 
+V 81
+====================
+* November-29-2017
+* Update lmk driver for a more stable version
+* General improves and bug fixes
+* For complete changelog list check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page177#post74674302)
+
 V 80
 ====================
 * November-28-2017
