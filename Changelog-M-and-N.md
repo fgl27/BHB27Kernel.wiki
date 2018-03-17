@@ -3,7 +3,7 @@
 
 V 90
 ====================
-* March-08-2018
+* March-17-2018
 * Add latest update to kernel thermal driver (Intellithermal)
 * Add latest update to BCL
 * Add BCL Hotplug control
