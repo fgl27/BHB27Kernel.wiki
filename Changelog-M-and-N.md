@@ -1,6 +1,16 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL.md)
 ====================
 
+V 90
+====================
+* March-08-2018
+* Add latest update to kernel thermal driver (Intellithermal)
+* Add latest update to BCL
+* Add BCL Hotplug control
+* Latest security patches, bug fixes and general improves.
+* For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page184#post75925212)
+
 V 89
 ====================
 * March-08-2018
