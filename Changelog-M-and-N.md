@@ -1,6 +1,14 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL.md)
 ====================
 
+V 91
+====================
+* March-24-2018
+* Fix disabling of kernel thermal driver (Intellithermal)
+* Latest security patches, bug fixes and general improves.
+* For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page184#post76001742)
+
 V 90
 ====================
 * March-17-2018
