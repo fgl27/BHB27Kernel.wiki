@@ -3,7 +3,7 @@
 
 V 93
 ====================
-* mai-21-2018
+* may-21-2018
 * Latest security patches, bug fixes and general improves.
 * For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page185#post76583602)
