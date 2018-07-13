@@ -1,9 +1,16 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL_O.md)
 ====================
 
+V 99 Oreo
+====================
+* July-13-2018
+* General kernel improves to keep up with oreo ROM changes
+* For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page190#post77062985)
+
 V 98 Oreo
 ====================
-* Jully-09-2018
+* July-11-2018
 * Preventing system to setup WiFi as US only, this allow the device to see all available WiFi channels
 * General kernel improves
 * For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
@@ -11,7 +18,7 @@ V 98 Oreo
 
 V 97 Oreo
 ====================
-* Jully-09-2018
+* July-09-2018
 * Add the kernel fix that allow adding/removing lock screen pin/password on Oreo
 * Latest security updated and bug fixes
 * For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
@@ -19,14 +26,14 @@ V 97 Oreo
 
 V 96 Oreo
 ====================
-* Jully-07-2018
+* July-07-2018
 * Latest security updated and bug fixes
 * For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page189#post77012258)
 
 V 95 Oreo
 ====================
-* Jully-05-2018
+* July-05-2018
 * Initial Oreo release
 * For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page188#post76995278)
