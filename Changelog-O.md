@@ -1,7 +1,15 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL_O.md)
 ====================
-
 V 911 Oreo
+====================
+* July-22-2018
+* Remove in kernel fixes for quark inverted display
+* Add RAM overclock, it only actives when the CPU uses the top two CPU frequencies 2880 or 2841
+* General kernel improves to keep up with oreo ROM changes
+* For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page190#post77139638)
+
+V 910 Oreo
 ====================
 * July-20-2018
 * General kernel improves to keep up with oreo ROM changes
