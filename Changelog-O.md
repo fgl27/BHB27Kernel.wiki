@@ -3,7 +3,7 @@
 V 911 Oreo
 ====================
 * July-22-2018
-* Remove in kernel fixes for quark inverted display
+* Remove in kernel fixes for quark inverted display, is all in the ROM now, no flipping from the kernel
 * Add RAM overclock, it only actives when the CPU uses the top two CPU frequencies 2880 or 2841
 * General kernel improves to keep up with oreo ROM changes
 * For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
