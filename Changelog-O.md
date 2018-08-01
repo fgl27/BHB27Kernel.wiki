@@ -1,5 +1,13 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL_O.md)
 ====================
+
+V 912 Oreo
+====================
+* August-01-2018
+* General kernel improves
+* For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page191#post77223749)
+
 V 911 Oreo
 ====================
 * July-22-2018
