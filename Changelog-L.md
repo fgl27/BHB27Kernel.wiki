@@ -8,7 +8,6 @@ Set-05-2016
 * General improves
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page99#post68546537)
 
-===================
 05-02-2016
 ====================
 * V.1.2.9-1-L
@@ -20,7 +19,6 @@ Set-05-2016
 * Update ZZmoove CPU_Gov
 * Linux bugs fix from upstream
 
-===================
 03-25-2016
 ====================
 * V.1.2.9-L
@@ -34,7 +32,6 @@ Set-05-2016
 * I/O: Set BFQ and CFQ Slice Idle Default to 0
 * Thermal/BCL: remove BCL controlling hotplug and Change max_freq values to prevent BCL locking the CPU frequency to a too much low value (this will help to the CPU not get stuck in 1958 Mhz frequency as reported)
 
-===================
 03-17-2016
 ====================
 * V.1.2.8
@@ -45,7 +42,6 @@ Set-05-2016
 * Sound improve High performance mode
 * Include a pack with CAF changes and updates to apq8084
 
-===================
 03-13-2016
 ====================
 * V.1.2.7.1
@@ -53,7 +49,6 @@ Set-05-2016
 * Fix intellitermal not enable at boot.
 * Disable umbrela core as default cpu gov, to prevent lock on a low frequency.
 
-===================
 03-13-2016
 ====================
 * V.1.2.7
@@ -70,7 +65,6 @@ Set-05-2016
 * Give user full Init.d Support even if the ROM init.d is broken
 * Some other general bugs fix...
 
-===================
 02-22-2016
 ====================
 * V.1.2.6
@@ -92,13 +86,11 @@ Set-05-2016
 * Fix Suspended/resume log and error's, improve even more the suspended latency.
 * Minor updates so the kernel can keep up with the changes on the ROM's
 
-===================
 01-28-2016
 ====================
 * V.1.2.5
 * Included media and video drivers updates to support the fix to the Netflix app bug that occurs to some users on RR
 
-===================
 01-25-2016
 ====================
 * V.1.2.4
@@ -127,7 +119,6 @@ Set-05-2016
 * Use Stock google GCC 4.8 to build the kernel to keep the modules and kernel close to stock 5.1 blobs and CM source, this prevent incompatibility and minor error.
 * + Some minor updates and fix for this whole package work.
 
-===================
 14-01-2016
 ====================
 * V.1.2.3
@@ -136,7 +127,6 @@ Set-05-2016
 * Mokee link update, Mokee server finally released a new ROM
 * Minor updates so the kernel can keep up with the changes on the ROM's
 
-===================
 01-05-2016
 ====================
 * V.1.2.2
@@ -160,7 +150,6 @@ near to full. This methods will reduce the number of recharging times
 
 This must be used only with new version of custom ROM released 01/04 and forward, in old version if used the user will have no sound in some types of file like MP3.
 
-===================
 12-27-2015
 ====================
 * V.1.2.1
@@ -185,7 +174,6 @@ On future updates when downgrade to V 1.2.1 and up will not be necessary do re-f
 So make a backup before flash this.
 
 
-===================
 12-24-2015
 ====================
 * V.1.2.0
@@ -197,7 +185,6 @@ So make a backup before flash this.
 * Clean the kernel disabel some unused module, and removing compilations warnings.
 * Minor updates so the kernel can keep up with the changes on the ROM.
 
-===================
 12-13-2015
 ====================
 * V.1.1.9
@@ -205,7 +192,6 @@ So make a backup before flash this.
 * Auto brightness improves
 * Minor updates so the kernel can keep up with the changes on the ROM's
 
-===================
 12-09-2015
 ====================
 * V.1.1.8
@@ -217,7 +203,6 @@ This can be edited by the user on the kernel apk, in case you think is too much,
 * CPU optimizations.
 * Minor updates so the kernel can keep up with the changes on the ROM's
 
-===================
 12-03-2015
 ====================
 * V.1.1.7
@@ -231,13 +216,11 @@ This can be edited by the user on the kernel apk, in case you think is too much,
 * Remove + symbol from kernel version string end, only visual dont change a ting to the kernel.
 * Minor updates so the kernel can keep up with the changes on the ROM's
 
-===================
 11-28-2015
 ====================
 * V.1.1.6
 * Include the changes to support XT1254 and XT1250 made by CM dev
 
-===================
 11-27-2015
 ====================
 * V.1.1.5
@@ -247,7 +230,6 @@ This can be edited by the user on the kernel apk, in case you think is too much,
 * Included the latest changes of CM12.1 kernel tree. 
 * Minor updates so the kernel can keep up with the changes on the ROM's
 
-===================
 11-20-2015
 ====================
 * V.1.1.4
@@ -265,7 +247,6 @@ This can be edited by the user on the kernel apk, in case you think is too much,
 * Minor updates to Drivers/CPU files so that the new CPU_GOV package works.
 * Minor updates so the kernel can keep up with the changes on the ROM's.
 
-===================
 11-11-2015
 ====================
 * V.1.1.3
@@ -273,7 +254,6 @@ This can be edited by the user on the kernel apk, in case you think is too much,
 * Improve the support for all devices (XT1225, XT1250 and XT1254 ) hoping this fix support to not working device, please XT1250 and XT1254 report.
 * Minor updates so the kernel can keep up with the changes on the ROM's.
 
-===================
 11-05-2015
 ====================
 * V.1.1.2
@@ -285,7 +265,6 @@ This can be edited by the user on the kernel apk, in case you think is too much,
 * Minor updates so the kernel can keep up with the changes on the ROM's.
 * GCC compiler update and optimized to support android M (not really necessary right now, doesn't bring any noticeable improve to the kernel today, but is good to know that the compiler is ready and optimized for M).
 
-===================
 10-30-2015
 ====================
 * V.1.1.1
@@ -293,14 +272,12 @@ This can be edited by the user on the kernel apk, in case you think is too much,
 * Revert Heavy Hitter Filter and Proportional Integral Controller Enhanced network optimization algorithm.
 * Revert some USB changes.
 
-===================
 10-29-2015
 ====================
 * V.1.1.0
 * Linux 3.10.92 Update 
 * Audio Fix form CM SkrilaxCZ (some app like google play and eleven CM music player did not reproduce sound, now is fix, I have tested it on google play music)
 
-===================
 10-27-2015
 ====================
 * V.1.0.9
@@ -309,7 +286,6 @@ This can be edited by the user on the kernel apk, in case you think is too much,
 * Most features are working even better + some other features that was not possible to work on quark before are now enable, like deep-sleep wiling charging.
 * Be aware this version will only work if you update your ROM to the last version of CM RR etc form 10/28 and up.
 
-===================
 10-25-2015
 ====================
 * V.1.0.8
@@ -322,13 +298,11 @@ This can be edited by the user on the kernel apk, in case you think is too much,
 - Usb: dwc3-msm: Ignore multiple VBUS notifications (Bug fix, to a bug that may leaves the device in a non-suspended state, when plug and remove something on the USB port.)
 - And other improves/updates and bug fix related to CPU, drivers, Power, Battery, touch screen and etc that are necessary to all this update package to work...
 
-===================
 10-23-2015
 ====================
 * V.1.0.7
 * Add suport to Mokee ROM Using [Carliv Image Kitchen Tool](http://forum.xda-developers.com/android/development/tool-cika-carliv-image-kitchen-android-t3013658)
 
-===================
 10-21-2015
 ====================
 * V.1.0.7
@@ -343,7 +317,6 @@ This can be edited by the user on the kernel apk, in case you think is too much,
 * Update Kernel to Linux 3.10.90
 * Misc improves and updates so the kernel can keep up with the changes on the ROM's
 
-===================
 10-06-2015
 ====================
 * V.1.0.6
@@ -360,7 +333,6 @@ This can be edited by the user on the kernel apk, in case you think is too much,
 * Enable Full -O3 optimization level to the kernel 
 * Enable LZ4 compression algorithm to the compilation process of the kernel
 
-===================
 10-02-2015
 ====================
 * V.1.0.5
@@ -383,7 +355,6 @@ BFQ, FIOPS, ZEN, FIFO, VR, SIO, SIOPLUS and TRIPNDROID
 * Update GCC compiler from 4.8 to 4.8.5 
 * + not listed small changes and improves that is included in it change ( basically... existent files and config updates, needed by the new add features).
 
-===================
 09-24-2015
 ====================
 
