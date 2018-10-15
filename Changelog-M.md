@@ -6,7 +6,7 @@ V 202-4-M
 * General Linux updates and improves
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page122#post69303109)
 
-===================
+
 V 202-3-M
 ====================
 * Oct-20-2016
@@ -16,7 +16,7 @@ V 202-3-M
 * General Linux updates and improves
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page120#post69211913)
 
-===================
+
 V 202-2-M
 ====================
 * Oct-12-2016
@@ -25,7 +25,7 @@ V 202-2-M
 * General Kernel improves
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page116#post69097335)
 
-===================
+
 V 202-1-M
 ====================
 * Oct-06-2016
@@ -33,7 +33,7 @@ V 202-1-M
 * General init improve
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page114#post69008124)
 
-===================
+
 V 202-0-M
 ====================
 * Oct-02-2016
@@ -47,7 +47,7 @@ V 202-0-M
 * General improves and updates
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/post68957457)
 
-===================
+
 V 201-9-M
 ====================
 * Set-27-2016
@@ -55,7 +55,7 @@ V 201-9-M
 * Init improve code
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/post68888643)
 
-===================
+
 V 201-8-M
 ====================
 * Set-22-2016
@@ -65,7 +65,7 @@ V 201-8-M
 * Disable ZEN hotplug it doesn't not work.
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page107#post68813446)
 
-===================
+
 V 201-7-M
 ====================
 * Set-18-2016
@@ -76,7 +76,7 @@ V 201-7-M
 * General security/kernel updates
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page104#post68754335)
 
-===================
+
 V 201-6-M
 ====================
 * Set-12-2016
@@ -87,7 +87,7 @@ V 201-6-M
 * General improves
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page103#post68657413)
 
-===================
+
 V 201-5-M
 ====================
 * Set-08-2016
@@ -96,7 +96,7 @@ V 201-5-M
 * Add "clean_devices" script - It clean off VZW config out of none VZW devices (A lot was add and is not need to XT1225 user or none Verizon users)
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page101#post68597386)
 
-===================
+
 V 201-4-M
 ====================
 * Set-05-2016
@@ -108,21 +108,21 @@ V 201-4-M
 * Improve memory allocation
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page99#post68546465)
 
-===================
+
 V 201-3-M
 ====================
 * Ago-20-2016
 * Disable PROCESS_RECLAIM the featuring doesn't work on custom ROM but over works on Stock ROM.
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page96#post68284912)
 
-===================
+
 V 201-2-M
 ====================
 * Ago-14-2016
 * Remove some parts of Live Display support to fix random reset of Kcal
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page94#post68178713)
 
-===================
+
 V 201-1-M
 ====================
 * Ago-11-2016
@@ -130,7 +130,7 @@ V 201-1-M
 * Included a patch with the latest Google update general improves, bugs fix and security patch's
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page92#post68141722)
 
-===================
+
 V 201-0-M
 ====================
 * Ago-08-2016
@@ -144,7 +144,7 @@ Most notable changes...
 * Fix Impulse CPU GOV
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page91#post68103300)
 
-===================
+
 V 200-9-M
 ====================
 * Ago-01-2016
@@ -154,7 +154,7 @@ V 200-9-M
 * + General Improves
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page90#post68004027)
 
-===================
+
 V 200-8-M
 ====================
 * Jul-24-2016
@@ -166,7 +166,7 @@ V 200-8-M
 * + General Improves
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page87#post67891171)
 
-===================
+
 V 200-7-M
 ====================
 * Jul-20-2016
@@ -174,7 +174,7 @@ V 200-7-M
 * Remove busybox, adapt start scripts to run on .sh
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/post67835204)
 
-===================
+
 V 200-6-M
 ====================
 * Jul-04-2016
@@ -193,14 +193,12 @@ system reboot to reduce the reboot latency.)
 * + some general kernel updates...
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page84#post67606159)
 
-===================
 Jun-25-2016
 ====================
 * V 200-5-M
 * Fix startup after data erase from bootloader, also fix for device freeze at bootlogo when trying to encrypt the device.
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page82#post67483678)
 
-===================
 Jun-21-2016
 ====================
 * V 200-4-M
@@ -212,20 +210,17 @@ Jun-21-2016
 * Set input boost times as it is on Stock (interval 20ms and  Input interval 40ms).
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page80#post67426628)
 
-===================
 Jun-15-2016
 ====================
 * **V.2.0.0-3-M**
 * Fix ADB over PC, not working after linux update, now it is.
 
-===================
 Jun-14-2016
 ====================
 * **V.2.0.0-2-M**
 * Linux update 3.10.40 to 3.10.101
 * Enable all the changes made previously on v129.9 and below, that were more linux depende.
 
-===================
 Jun-11-2016
 ====================
 * **V.2.0.0-1-M**
@@ -234,7 +229,6 @@ Jun-11-2016
 * Add CAF support pack to the wifi driver
 * Test with new and old radio image and they all work...
 
-===================
 Jun-11-2016
 ====================
 * **V.2.0.0-0-M**
@@ -270,7 +264,6 @@ sync_threshold to 300
 input_boost_ms to 500ms
 * I/O read_ahead to 1536
 
-===================
 Jun-06-2016
 ====================
 * V.1.2.9-9-M
@@ -278,7 +271,6 @@ Jun-06-2016
 * Add exFAT (FAT12/FAT16/FAT32(VFAT)/FAT64(ExFAT)) and NTFS support to the Kernel
 * General build improve.
 
-===================
 May-29-2016
 ====================
 * V.1.2.9-8-M
@@ -296,7 +288,6 @@ May-29-2016
 * Optimize kernel cfbfillrect function
 * Speed up console framebuffer imageblit function
 
-===================
 May-25-2016
 ====================
 * V.1.2.9-7-M
@@ -304,7 +295,6 @@ May-25-2016
 * General Linux Updates
 * Updates from CM13.
 
-===================
 May-16-2016
 ====================
 * V.1.2.9-6-M
@@ -312,7 +302,6 @@ May-16-2016
 * General Linux Updates
 * Revert some power changes to prevent the device from random reboot after be sleep for some time
 
-===================
 05-09-2016
 ====================
 * V.1.2.9-5-M
@@ -321,7 +310,6 @@ May-16-2016
 * Correct a few direct references to HZ
 * Set S2W timeout to 900ms to correct not working direction after lates changes.
 
-===================
 04-29-2016
 ====================
 * V.1.2.9-4-M
@@ -333,7 +321,6 @@ May-16-2016
 * Update Kernel adiutor download links
 * Build improves only affect me, but create a script to build the kernel, copy and check all the files, make and sigh the zip, with just one command on the terminal, this makes very easy to my build process.
 
-===================
 04-22-2016
 ====================
 * V.1.2.9-3-M
@@ -343,7 +330,6 @@ May-16-2016
 * Included latest CAF 8084 changes
 * Minor version up, just changes to better support Marshmallow until we have a Moto kernel source for MM
 
-===================
 04-14-2016
 ====================
 * V.1.2.9-2-M
@@ -351,14 +337,12 @@ May-16-2016
 * Selinux fix some new denials
 * Minor version up, just changes to better support Marshmallow
 
-===================
 04-07-2016
 ====================
 * V.1.2.9-1-M
 * Included all the latest CM13.0 changes and Fix's.
 * **Don't use this on a old ROM version that came previously to today 04/06.**
 
-===================
 04-04-2016
 ====================
 * V.1.2.9-M
@@ -375,7 +359,7 @@ May-16-2016
 * Sound control Clean up not working functions
 * Sound improve High performance mode
 
-===================
+
 20160308
 ====================
 * V 1.2.6 teste 15 included...
@@ -388,7 +372,7 @@ This features need more test before released on the long run can cause bugs.
 * Enable adreno idler by default
 * Included the test version number on the kernel version name
 
-===================
+
 20160304
 ====================
 * V 1.2.6 teste 14 included...
@@ -444,7 +428,7 @@ This features need more test before released on the long run can cause bugs.
 * **Misc** Disable Fsync by default
 * Other config that come enable on the kernel are enable by Moto on stock Kernel
 
-===================
+
 20160302
 ====================
 * V 1.2.6 teste 13 included...
