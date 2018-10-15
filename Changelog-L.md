@@ -1,4 +1,3 @@
-===================
 Set-05-2016
 ====================
 * V.1.3.0-0-L
@@ -376,7 +375,6 @@ BFQ, FIOPS, ZEN, FIFO, VR, SIO, SIOPLUS and TRIPNDROID
 * Add TCP-CONG Westwood, bic, Highspeed, Hybla, Htcp
 * Implemented CPU optimizations Flags to the Kernel (more optimizations to come in next build)
 
-====================
 09-21-2015
 ====================
 
