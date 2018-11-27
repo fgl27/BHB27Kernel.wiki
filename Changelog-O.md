@@ -1,6 +1,13 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL_O.md)
 ====================
 
+V 923 Oreo
+====================
+* November-27-2018
+* Fix a issue preventing some sensors to properly start at boot (Probably xt1225 only issue)
+* For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page196#post78273189)
+
 V 922 Oreo
 ====================
 * November-24-2018
