@@ -1,6 +1,12 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL_P.md)
 ====================
 
+V 939 Q_Pie
+====================
+* March-07-2020
+* For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/post81955925)
+
 V 938 Q_Pie
 ====================
 * February-16-2020
