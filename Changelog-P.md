@@ -5,6 +5,12 @@ V 945 Q_Pie
 ====================
 * July-20-2020
 * For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page202#post83248461)
+
+V 945 Q_Pie
+====================
+* July-20-2020
+* For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page202#post83102029)
 
 V 944 Q_Pie
