@@ -1,6 +1,18 @@
 [BHB27KERNEL source Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_BHB27KERNEL_P.md)
 ====================
 
+V 956 Q_Pie
+====================
+* May-03-2021
+* For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/t/kernel-all-quark-bhb27-kernel-android-5-1-1-to-10-x-for-custom-and-stock-roms.3207526/page-102#post-84950497)
+
+V 955 Q_Pie
+====================
+* January-14-2021
+* For complete changelog list of changes check the **BHB27KERNEL source Changelog** link on the top of the page
+* [XDA-Post](https://forum.xda-developers.com/t/kernel-all-quark-bhb27-kernel-android-5-1-1-to-10-x-for-custom-and-stock-roms.3207526/page-102#post-84291135)
+
 V 954 Q_Pie
 ====================
 * November-09-2020
